@@ -1,6 +1,6 @@
 ## **Wiki**
 
-* [Оглавление](https://github.com/sbakhareva/graduation-work/wiki)
+* [Главная страница](https://github.com/sbakhareva/graduation-work/wiki)
 
 ## О сервисе:
 
