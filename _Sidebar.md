@@ -1,6 +1,6 @@
 ## **Wiki**
 
-* [Главная страница](https://github.com/sbakhareva/graduation-work/wiki/Ads%E2%80%90Online-Wiki)
+* [Ads-Online Wiki](https://github.com/sbakhareva/graduation-work/wiki/Ads%E2%80%90Online-Wiki)
 
 ## О сервисе:
 
